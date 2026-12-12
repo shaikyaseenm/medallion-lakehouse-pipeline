@@ -1,0 +1,4 @@
+property_id,property_name,market,asset_class,total_sqft,updated_at
+PROP-103,Houston Galleria Tower,Houston,Office,185000,2026-01-20T14:00:00Z
+PROP-105,Fort Worth Distribution Center,fort worth,Industrial,310000,2026-01-20T14:30:00Z
+PROP-999,Invalid Negative Property,Austin,Retail,-4200,2026-01-20T15:00:00Z

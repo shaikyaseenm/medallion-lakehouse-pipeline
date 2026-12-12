@@ -1,0 +1,5 @@
+lease_id,property_id,tenant_name,monthly_rent_usd,leased_sqft,status,start_date,end_date,updated_at
+LSE-203,PROP-102,LoneStar Freight Co,44500,165000,active,2024-03-01,2028-02-28,2026-01-20T14:10:00Z
+LSE-207,PROP-103,Bayou Energy Advisors,28000,54000,active,2026-01-15,2029-01-14,2026-01-20T14:20:00Z
+LSE-208,PROP-105,Trinity Cold Storage,52000,220000,active,2026-01-01,2030-12-31,2026-01-20T14:40:00Z
+LSE-209,PROP-104,Riverwalk Boutique,14500,26000,active,2026-01-10,2028-01-09,2026-01-20T15:05:00Z

@@ -1,0 +1,7 @@
+property_id,property_name,market,asset_class,total_sqft,updated_at
+PROP-101, Austin Tech Plaza ,austin,Office,120000,2026-01-10T08:00:00Z
+PROP-102,Dallas Logistics Hub,dallas,Industrial,240000,2026-01-10T08:00:00Z
+PROP-102,Dallas Logistics Hub,Dallas,Industrial,250000,2026-01-12T09:30:00Z
+PROP-103,Houston Galleria Tower,houston,Office,180000,2026-01-11T10:15:00Z
+PROP-104,San Antonio Retail Walk,San Antonio,Retail,85000,2026-01-11T11:00:00Z
+,Missing Key Building,Austin,Office,50000,2026-01-11T12:00:00Z

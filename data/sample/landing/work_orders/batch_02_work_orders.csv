@@ -1,0 +1,4 @@
+work_order_id,property_id,category,priority,created_at,completed_at,cost_usd,sla_hours,updated_at
+WO-303,PROP-103,Plumbing,Low,2026-01-08T10:00:00Z,2026-01-10T09:00:00Z,720.00,48,2026-01-20T14:50:00Z
+WO-307,PROP-105,Dock Door,High,2026-01-18T06:00:00Z,2026-01-18T11:00:00Z,1850.00,12,2026-01-18T11:15:00Z
+WO-308,PROP-103,Elevator,High,2026-01-19T09:00:00Z,2026-01-20T01:00:00Z,3100.00,12,2026-01-20T01:10:00Z
