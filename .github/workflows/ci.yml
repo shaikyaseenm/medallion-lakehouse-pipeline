@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt pytest flake8
+          python -m pip install --no-deps -e .
+
+      - name: Lint with flake8
+        run: python -m flake8 src tests --max-line-length=100
+
+      - name: Run unit and integration tests
+        run: python -m pytest
+
+      - name: Smoke test end-to-end pipeline
+        run: |
+          python -m medallion_lakehouse run --config config/pipeline.yaml
+          python -m medallion_lakehouse status --config config/pipeline.yaml
+          python -m medallion_lakehouse inspect-lineage --config config/pipeline.yaml
