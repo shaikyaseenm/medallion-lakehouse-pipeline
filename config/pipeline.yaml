@@ -1,0 +1,51 @@
+pipeline:
+  name: cre-medallion-lakehouse
+  landing_dir: data/sample/landing
+  bronze_dir: runtime/lakehouse/bronze
+  silver_dir: runtime/lakehouse/silver
+  quarantine_dir: runtime/lakehouse/quarantine
+  gold_dir: runtime/lakehouse/gold
+  catalog_db: runtime/lakehouse/catalog.db
+  warehouse_db: runtime/lakehouse/warehouse.db
+  ingest_date: "2026-02-01"
+
+sources:
+  properties:
+    file_glob: "*.csv"
+    primary_key: property_id
+    watermark_column: updated_at
+    required_columns:
+      - property_id
+      - property_name
+      - market
+      - asset_class
+      - total_sqft
+      - updated_at
+  leases:
+    file_glob: "*.csv"
+    primary_key: lease_id
+    watermark_column: updated_at
+    required_columns:
+      - lease_id
+      - property_id
+      - tenant_name
+      - monthly_rent_usd
+      - leased_sqft
+      - status
+      - start_date
+      - end_date
+      - updated_at
+  work_orders:
+    file_glob: "*.csv"
+    primary_key: work_order_id
+    watermark_column: updated_at
+    required_columns:
+      - work_order_id
+      - property_id
+      - category
+      - priority
+      - created_at
+      - completed_at
+      - cost_usd
+      - sla_hours
+      - updated_at
